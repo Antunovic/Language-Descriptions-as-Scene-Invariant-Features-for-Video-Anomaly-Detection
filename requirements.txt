@@ -1,0 +1,27 @@
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data processing
+numpy>=1.24.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+pandas>=2.0.0
+pyarrow>=12.0.0
+fastparquet>=2023.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+
+# Vision-Language Models (InternVL3.5-8B)
+transformers>=4.51.0
+accelerate>=0.26.0
+timm>=0.9.0
+einops>=0.7.0
+
+# Sentence Embeddings (Qwen3-Embedding-8B)
+sentence-transformers>=2.7.0
+protobuf>=3.20.0
+sentencepiece>=0.1.99
