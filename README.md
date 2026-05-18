@@ -1,4 +1,4 @@
-# Zero-Shot Video Anomaly Detection via Chain-of-Thought Reasoning
+# Language Descriptions as Scene-Invariant Features for Video Anomaly Detection
 
 ## Overview
 This repository contains the implementation of a zero-shot anomaly detection method for video analysis using chain-of-thought reasoning.
